@@ -42,3 +42,9 @@ You need to add the tag `CompactStreet` to your street building / menu to be pus
 
 The changes are applied with `LoadAfterIds: '*'`.
 Avoid adding your building in that loading stage, otherwise contact me to add a dependency.
+
+## Changes
+
+### 1.1.2
+
+- Automatically merge progression tabs and support the `CompactStreet` marker for street ordering.

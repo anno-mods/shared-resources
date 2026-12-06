@@ -146,14 +146,19 @@ Shared mods in this repository may be used by many others. Strict rules are need
 - Size should be kept as small as possible. Shared mods will be repeated in every Mod that is using it.
 - No modloader warnings.
 - Naming scheme: ModID should match ModName to allow automatic dependency in VSCode Build & Deploy.
+- When adding new assets, update `GuidRanges` in `modinfo.json` as needed.
 
 If your shared mod follows different rules, is very big or only useful for a few then simply linking it in the above mods section may be the better choice.
+
+GitHub Actions uses [anno-mod-build](https://github.com/jakobharder/anno-mod-build) to build and validate the shared mods, including GUID reservations.
 
 ### Create a release
 
 Make sure to update the version in `modinfo.json`!
 
 All you need to do is to create a tag with the version and a `v` in front (e.g. `v8.3`). A draft release will be created for you.
+
+Each shared mod needs a nonempty README chapter matching its `Version`.
 
 #### Version scheme
 
