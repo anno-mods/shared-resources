@@ -177,7 +177,7 @@ Changing the description of categories and buildings is possible already possibl
 
 ## Changes
 
-### 10.14
+### 10.15
 
 - Corrected Japanese translations (thanks to machax350)
 
