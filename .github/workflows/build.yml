@@ -1,0 +1,21 @@
+name: Build mods
+on:
+  push:
+    tags: ["*"]
+  pull_request:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jakobharder/anno-mod-build@v1
+        with:
+          shared: "**/modinfo.json"
+      - uses: softprops/action-gh-release@v3
+        if: github.ref_type == 'tag'
+        with:
+          draft: true
+          files: out/*.zip
+          fail_on_unmatched_files: true
