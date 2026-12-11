@@ -177,6 +177,10 @@ Changing the description of categories and buildings is possible already possibl
 
 ## Changes
 
+### 10.16
+
+- Restore the Cinema as an effect target for ten town hall items that were incorrectly targeting the Monastery pool.
+
 ### 10.15
 
 - Corrected Japanese translations (thanks to machax350)
